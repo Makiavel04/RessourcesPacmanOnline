@@ -1,0 +1,23 @@
+# Compilation
+*.class
+bin/
+target/
+build/
+.vscode
+
+# Eclipse
+.metadata/
+.settings/
+.loadpath
+.recommenders/
+# .project et .classpath : à garder SI ton prof doit importer le projet direct
+
+# Docker & Logs
+*.log
+*.jks
+*.tar
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db

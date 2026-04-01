@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"pacman.online.commun.dto"},{"l":"pacman.online.commun.dto.game"},{"l":"pacman.online.commun.dto.lobby"},{"l":"pacman.online.commun.moteur"}];updateSearchResults();
